@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.venv/
+
+# Dataset
+dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+# Large processed training arrays
+processed_data/X_train.npy
+processed_data/X_val.npy
+processed_data/X_test.npy
+processed_data/y_train.npy
+processed_data/y_val.npy
+processed_data/y_test.npy
